@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0a1f44" />
+    <meta name="description" content="Matrix Computer Education — Premium IT training institute in Dahisar East, Mumbai. Job oriented, programming and modular computer courses with 100% placement support." />
+    <title>Matrix Computer Education — Learn. Grow. Succeed.</title>
+
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+    <!-- AOS scroll reveal -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+    <!-- Site CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <noscript>You need to enable JavaScript to run this site.</noscript>
+
+    <!-- Hidden React root (kept for build pipeline compatibility) -->
+    <div id="root" style="display:none"></div>
+
+    <!-- ============== NAVBAR ============== -->
+    <nav class="navbar navbar-expand-lg fixed-top mx-navbar" id="mxNavbar">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+                <span class="brand-mark">M</span>
+                <span class="brand-text">
+                    <strong>Matrix</strong>
+                    <em>Computer Education</em>
+                </span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mxNav" aria-controls="mxNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="fa-solid fa-bars" style="color:#fff;font-size:1.1rem"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mxNav">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#job-oriented">Job Oriented</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#programming">Programming</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#modular">Modular</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#why-us">Why Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item ms-lg-2"><a class="btn btn-cta-nav" href="#job-oriented">Enroll Now <i class="fa-solid fa-arrow-right ms-1"></i></a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============== HERO CAROUSEL ============== -->
+    <header id="home" class="hero-wrapper">
+        <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="3000">
+            <div class="carousel-indicators mx-indicators">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="4"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="5"></button>
+            </div>
+
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="hero-bg zoom-anim" style="background-image:url('images/Banner1.png')"></div>
+                    <div class="hero-overlay"></div>
+                    <div class="hero-content">
+                        <span class="hero-eyebrow" data-aos="fade-down">Welcome to Matrix</span>
+                        <h1 class="hero-title">Shape Your Future With <span class="text-orange">Premium IT Training</span></h1>
+                        <p class="hero-sub">Industry-aligned job oriented courses with 100% placement support — Dahisar East, Mumbai.</p>
+                        <a href="#job-oriented" class="btn btn-hero">Explore Courses <i class="fa-solid fa-arrow-right ms-2"></i></a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="hero-bg zoom-anim" style="background-image:url('images/Banner2.png')"></div>
+                    <div class="hero-overlay"></div>
+                    <div class="hero-content">
+                        <span class="hero-eyebrow">Full Stack &amp; MERN</span>
+                        <h1 class="hero-title">Become a <span class="text-orange">Full Stack Developer</span> in 6 Months</h1>
+                        <p class="hero-sub">Master React, Node, MongoDB &amp; live projects with mentor-led training.</p>
+                        <a href="#job-oriented" class="btn btn-hero">View Brochure <i class="fa-solid fa-arrow-right ms-2"></i></a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="hero-bg zoom-anim" style="background-image:url('images/Banner3.png')"></div>
+                    <div class="hero-overlay"></div>
+                    <div class="hero-content">
+                        <span class="hero-eyebrow">100% Job Guarantee</span>
+                        <h1 class="hero-title">Land Your <span class="text-orange">Dream Tech Job</span></h1>
+                        <p class="hero-sub">Placement-focused curriculum, resume building &amp; live interview prep.</p>
+                        <a href="#why-us" class="btn btn-hero">Why Choose Us <i class="fa-solid fa-arrow-right ms-2"></i></a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="hero-bg zoom-anim" style="background-image:url('images/Banner4.png')"></div>
+                    <div class="hero-overlay"></div>
+                    <div class="hero-content">
+                        <span class="hero-eyebrow">0% Interest EMI</span>
+                        <h1 class="hero-title">Affordable <span class="text-orange">EMI Plans</span> Available</h1>
+                        <p class="hero-sub">High ROI courses with flexible 0% interest installments.</p>
+                        <a href="#contact" class="btn btn-hero">Talk To Us <i class="fa-solid fa-phone ms-2"></i></a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="hero-bg zoom-anim" style="background-image:url('images/banner5.png')"></div>
+                    <div class="hero-overlay"></div>
+                    <div class="hero-content">
+                        <span class="hero-eyebrow">Programming Mastery</span>
+                        <h1 class="hero-title">From <span class="text-orange">Zero to Hero</span> in Coding</h1>
+                        <p class="hero-sub">Python, Java, C, C++, JavaScript, React — hands-on practical learning.</p>
+                        <a href="#programming" class="btn btn-hero">Start Learning <i class="fa-solid fa-code ms-2"></i></a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="hero-bg zoom-anim" style="background-image:url('images/Banner6.png')"></div>
+                    <div class="hero-overlay"></div>
+                    <div class="hero-content">
+                        <span class="hero-eyebrow">Modular &amp; Office Courses</span>
+                        <h1 class="hero-title">MS Office, Tally, <span class="text-orange">Advanced Excel &amp; MSCIT</span></h1>
+                        <p class="hero-sub">Government-recognized certifications for your career boost.</p>
+                        <a href="#modular" class="btn btn-hero">View Courses <i class="fa-solid fa-arrow-right ms-2"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <button class="carousel-control-prev mx-ctrl" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span aria-hidden="true"><i class="fa-solid fa-chevron-left"></i></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next mx-ctrl" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span aria-hidden="true"><i class="fa-solid fa-chevron-right"></i></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+        <div class="hero-marquee">
+            <div class="marquee-track">
+                <span><i class="fa-solid fa-graduation-cap"></i> 1500+ Students Trained</span>
+                <span><i class="fa-solid fa-briefcase"></i> 100% Placement Support</span>
+                <span><i class="fa-solid fa-medal"></i> Industry Recognized Certifications</span>
+                <span><i class="fa-solid fa-laptop-code"></i> Live Project Based Training</span>
+                <span><i class="fa-solid fa-rupee-sign"></i> 0% Interest EMI</span>
+                <span><i class="fa-solid fa-location-dot"></i> Near Dahisar Station</span>
+                <span><i class="fa-solid fa-graduation-cap"></i> 1500+ Students Trained</span>
+                <span><i class="fa-solid fa-briefcase"></i> 100% Placement Support</span>
+                <span><i class="fa-solid fa-medal"></i> Industry Recognized Certifications</span>
+                <span><i class="fa-solid fa-laptop-code"></i> Live Project Based Training</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ============== JOB ORIENTED COURSES ============== -->
+    <section id="job-oriented" class="section">
+        <div class="container">
+            <div class="section-head" data-aos="fade-up">
+                <span class="kicker">Career Tracks</span>
+                <h2 class="section-title">Job Oriented <span class="text-orange">Courses</span></h2>
+                <p class="section-sub">Industry-aligned career programs designed to make you job-ready with mentor support and 100% placement assistance.</p>
+            </div>
+
+            <div class="row g-4 row-cols-1 row-cols-sm-2 row-cols-lg-3 row-cols-xl-4" id="jobOrientedGrid"></div>
+        </div>
+    </section>
+
+    <!-- ============== PROGRAMMING COURSES ============== -->
+    <section id="programming" class="section section-alt">
+        <div class="container">
+            <div class="section-head" data-aos="fade-up">
+                <span class="kicker">Code With Confidence</span>
+                <h2 class="section-title">Programming <span class="text-orange">Courses</span></h2>
+                <p class="section-sub">Master the most in-demand programming languages with hands-on practice and project work.</p>
+            </div>
+
+            <div class="row g-4 row-cols-2 row-cols-md-3 row-cols-lg-4" id="programmingGrid"></div>
+        </div>
+    </section>
+
+    <!-- ============== MODULAR COURSES ============== -->
+    <section id="modular" class="section">
+        <div class="container">
+            <div class="section-head" data-aos="fade-up">
+                <span class="kicker">Skill Boost</span>
+                <h2 class="section-title">Modular <span class="text-orange">Courses</span></h2>
+                <p class="section-sub">Short, focused programs to upskill quickly — ideal for working professionals and students.</p>
+            </div>
+
+            <div class="row g-4 row-cols-1 row-cols-sm-2 row-cols-lg-4" id="modularGrid"></div>
+        </div>
+    </section>
+
+    <!-- ============== WHY CHOOSE US ============== -->
+    <section id="why-us" class="section section-why">
+        <div class="why-bg"></div>
+        <div class="container position-relative">
+            <div class="section-head" data-aos="fade-up">
+                <span class="kicker kicker-light">Why Matrix</span>
+                <h2 class="section-title text-white">Learn. Grow. <span class="text-orange">Succeed.</span></h2>
+                <p class="section-sub text-light-soft">Six powerful reasons students &amp; parents trust us — and keep referring friends and family.</p>
+            </div>
+
+            <div class="row g-4 row-cols-1 row-cols-sm-2 row-cols-lg-3" id="whyGrid"></div>
+        </div>
+    </section>
+
+    <!-- ============== FOOTER ============== -->
+    <footer id="contact" class="mx-footer">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-4">
+                    <div class="footer-brand">
+                        <span class="brand-mark big">M</span>
+                        <div>
+                            <strong>Matrix</strong>
+                            <em>Computer Education</em>
+                        </div>
+                    </div>
+                    <p class="footer-about">
+                        Matrix Computer Education in Dahisar East, Mumbai, is a well-known computer training institute offering a wide variety of courses for students, professionals, and beginners.
+                    </p>
+                    <div class="footer-badges">
+                        <span><i class="fa-solid fa-medal"></i> ISO Trusted</span>
+                        <span><i class="fa-solid fa-users"></i> 1500+ Alumni</span>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-2">
+                    <h4 class="footer-h">Explore More</h4>
+                    <ul class="footer-list">
+                        <li><a href="#home">About Us</a></li>
+                        <li><a href="#job-oriented">Courses</a></li>
+                        <li><a href="#why-us">Why Us</a></li>
+                        <li><a href="#contact">Payment Plan</a></li>
+                        <li><a href="#contact">Location Map</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-lg-3">
+                    <h4 class="footer-h">Follow Us</h4>
+                    <ul class="footer-list">
+                        <li><a href="#"><i class="fa-brands fa-facebook-f"></i> Facebook</a></li>
+                        <li><a href="#"><i class="fa-brands fa-instagram"></i> Instagram</a></li>
+                        <li><a href="#"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a></li>
+                        <li><a href="#"><i class="fa-brands fa-youtube"></i> YouTube</a></li>
+                        <li><a href="#"><i class="fa-brands fa-x-twitter"></i> Twitter</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3">
+                    <h4 class="footer-h">Contact Details</h4>
+                    <div class="contact-row">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <p>Shop no. 11, Ground floor, Hari Shankar Joshi Rd, Maratha Colony, Dahisar East, Mumbai, Maharashtra 400068</p>
+                    </div>
+                    <div class="contact-row">
+                        <i class="fa-solid fa-phone"></i>
+                        <p><a href="tel:9987949800">+91 99879 49800</a></p>
+                    </div>
+                    <div class="contact-row">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <p><a href="https://wa.me/917666358789" target="_blank" rel="noopener">+91 76663 58789</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="footer-divider" />
+
+            <div class="footer-bottom">
+                <small>© <span id="yr"></span> Matrix Computer Education. All rights reserved.</small>
+                <small>Crafted with <i class="fa-solid fa-heart" style="color:#ff7a18"></i> for future-ready learners.</small>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============== FLOATING BUTTONS ============== -->
+    <a href="tel:9987949800" class="float-btn float-call" aria-label="Call Now" data-testid="floating-call-btn">
+        <i class="fa-solid fa-phone"></i>
+        <span class="float-label">Call</span>
+    </a>
+    <a href="https://wa.me/917666358789?text=Hi%20Matrix%20Computer%20Education%2C%20I%20want%20to%20know%20more%20about%20your%20courses." target="_blank" rel="noopener" class="float-btn float-wa" aria-label="Chat on WhatsApp" data-testid="floating-whatsapp-btn">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="float-label">WhatsApp</span>
+    </a>
+
+    <!-- ============== ENQUIRY FORM MODAL ============== -->
+    <div class="modal fade mx-modal" id="enquiryModal" tabindex="-1" aria-labelledby="enquiryLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content glass-card">
+                <button type="button" class="btn-close-x" data-bs-dismiss="modal" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+                <div class="modal-body p-4 p-md-5">
+                    <div class="text-center mb-4">
+                        <div class="modal-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <h3 class="modal-title-text" id="enquiryLabel">Get Course Brochure</h3>
+                        <p class="modal-sub">Fill the form below to instantly view the brochure for <strong id="enqCourseName">this course</strong>.</p>
+                    </div>
+
+                    <form id="enquiryForm" novalidate>
+                        <div class="form-floating mx-input mb-3">
+                            <input type="text" class="form-control" id="fullName" placeholder="Full Name" required minlength="2" data-testid="enq-fullname-input" />
+                            <label for="fullName"><i class="fa-solid fa-user me-2"></i>Full Name</label>
+                            <div class="invalid-feedback">Please enter your full name (min 2 characters).</div>
+                        </div>
+
+                        <div class="form-floating mx-input mb-3">
+                            <input type="tel" class="form-control" id="contactNumber" placeholder="Contact Number" required pattern="^[6-9][0-9]{9}$" data-testid="enq-phone-input" />
+                            <label for="contactNumber"><i class="fa-solid fa-phone me-2"></i>Contact Number</label>
+                            <div class="invalid-feedback">Please enter a valid 10-digit Indian mobile number.</div>
+                        </div>
+
+                        <div class="form-floating mx-input mb-3">
+                            <input type="email" class="form-control" id="emailAddress" placeholder="Email Address" required data-testid="enq-email-input" />
+                            <label for="emailAddress"><i class="fa-solid fa-envelope me-2"></i>Email Address</label>
+                            <div class="invalid-feedback">Please enter a valid email address.</div>
+                        </div>
+
+                        <div class="form-floating mx-input mb-4">
+                            <textarea class="form-control" id="homeAddress" placeholder="Home Address" style="height: 90px" required data-testid="enq-address-input"></textarea>
+                            <label for="homeAddress"><i class="fa-solid fa-location-dot me-2"></i>Home Address</label>
+                            <div class="invalid-feedback">Please share your home address.</div>
+                        </div>
+
+                        <button type="submit" class="btn btn-submit w-100" data-testid="enq-submit-btn">
+                            <span class="btn-text">Submit &amp; View Brochure</span>
+                            <i class="fa-solid fa-arrow-right ms-2"></i>
+                        </button>
+                        <p class="form-note mt-3"><i class="fa-solid fa-lock"></i> Your details are 100% safe with us.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============== BROCHURE MODAL ============== -->
+    <div class="modal fade mx-modal" id="brochureModal" tabindex="-1" aria-labelledby="brochureLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg">
+            <div class="modal-content glass-card brochure-card">
+                <button type="button" class="btn-close-x" data-bs-dismiss="modal" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+                <div class="brochure-hero" id="brochureHero">
+                    <div class="brochure-hero-inner">
+                        <span class="brochure-tag" id="brochureTag">Career Track</span>
+                        <h3 class="brochure-title-text" id="brochureLabel">Course Title</h3>
+                        <p class="brochure-tagline" id="brochureTagline">Tagline</p>
+                    </div>
+                </div>
+
+                <div class="modal-body p-4 p-md-5">
+                    <div class="row g-4 brochure-stats">
+                        <div class="col-6 col-md-3">
+                            <div class="stat-pill">
+                                <i class="fa-solid fa-clock"></i>
+                                <small>Duration</small>
+                                <strong id="brDuration">—</strong>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="stat-pill">
+                                <i class="fa-solid fa-indian-rupee-sign"></i>
+                                <small>Fees</small>
+                                <strong id="brFees">—</strong>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="stat-pill">
+                                <i class="fa-solid fa-certificate"></i>
+                                <small>Certification</small>
+                                <strong>Industry Cert.</strong>
+                            </div>
+                        </div>
+                        <div class="col-6 col-md-3">
+                            <div class="stat-pill">
+                                <i class="fa-solid fa-briefcase"></i>
+                                <small>Placement</small>
+                                <strong>100% Support</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row g-4 mt-1">
+                        <div class="col-md-6">
+                            <h5 class="bx-title"><i class="fa-solid fa-list-check text-orange me-2"></i>Key Topics</h5>
+                            <ul class="bx-list" id="brTopics"></ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h5 class="bx-title"><i class="fa-solid fa-rocket text-orange me-2"></i>Career Opportunities</h5>
+                            <ul class="bx-list" id="brCareers"></ul>
+                        </div>
+                    </div>
+
+                    <div class="placement-banner">
+                        <i class="fa-solid fa-handshake"></i>
+                        <div>
+                            <strong>Placement &amp; Career Support</strong>
+                            <span>Mock interviews, resume building, portfolio reviews &amp; live company referrals.</span>
+                        </div>
+                    </div>
+
+                    <div class="brochure-actions">
+                        <button type="button" class="btn btn-brochure btn-download" id="downloadBrochureBtn" data-testid="brochure-download-btn">
+                            <i class="fa-solid fa-file-arrow-down"></i> Download Brochure
+                        </button>
+                        <a href="#" class="btn btn-brochure btn-wa" id="brochureWaBtn" target="_blank" rel="noopener" data-testid="brochure-whatsapp-btn">
+                            <i class="fa-brands fa-whatsapp"></i> WhatsApp Enquiry
+                        </a>
+                        <a href="tel:9987949800" class="btn btn-brochure btn-callus" data-testid="brochure-call-btn">
+                            <i class="fa-solid fa-phone"></i> Call Us
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============== SUCCESS TOAST ============== -->
+    <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 1090">
+        <div id="successToast" class="toast mx-toast" role="alert" aria-live="assertive" aria-atomic="true" data-bs-delay="3000">
+            <div class="toast-body">
+                <i class="fa-solid fa-circle-check"></i>
+                <div>
+                    <strong>Submitted Successfully!</strong>
+                    <span>Opening brochure for you…</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS animations -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <!-- jsPDF for brochure PDF generation -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <!-- Site JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
